@@ -135,7 +135,7 @@
     font-weight: 700;
 }
 
-.catalog-card-copy > span {
+.catalog-card-copy>span {
     color: #4c4e53;
 }
 
@@ -152,130 +152,57 @@
     text-align: center;
 }
 
-/* =====================================================
-   MODAL DETAIL PRODUK — LANDSCAPE
-===================================================== */
-
-.catalog-modal .modal-dialog {
-    width: calc(100% - 48px);
-    max-width: 900px;
-    padding: 24px;
+/* Tablet */
+@media (max-width: 991.98px) {
+    .catalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
 }
 
-.catalog-modal .modal-content {
-    overflow: hidden;
-    border: 0;
-    border-radius: 20px;
-    background: #fff;
-    box-shadow:
-        0 2px 14px -10px rgba(0, 0, 0, .25),
-        0 1px 10px -2px rgba(12, 37, 57, .2),
-        0 0 0 1px rgba(12, 37, 57, .1);
+/* HP */
+@media (max-width: 575.98px) {
+    .catalog-section {
+        padding: 32px 0 48px;
+    }
+
+    .catalog-heading h2 {
+        font-size: 32px;
+    }
+
+    .catalog-heading p {
+        font-size: 16px;
+    }
+
+    .catalog-filters {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .catalog-search {
+        grid-column: 1 / -1;
+        /* kolom search full width */
+    }
+
+    .catalog-search input,
+    .catalog-select select {
+        font-size: 16px;
+    }
+
+    .catalog-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .catalog-card-copy {
+        font-size: 16px;
+    }
+
+    .catalog-card-copy strong,
+    .catalog-card-copy b {
+        font-size: 18px;
+    }
 }
 
-.catalog-modal .modal-header {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    padding-top: 24px;
-    padding-bottom: 16px;
-    padding-left: 24px;
-    border-bottom: 0;
-}
-
-.catalog-modal .modal-title {
-    margin: 0;
-    color: #18181c;
-    font-size: 24px;
-    font-weight: 700;
-    line-height: 1.15;
-}
-
-.catalog-modal-close {
-    margin-left: auto;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: #333;
-    font-size: 1.5rem;
-    line-height: 1;
-    cursor: pointer;
-}
-
-.catalog-modal .modal-body {
-    padding: 0 24px 24px;
-}
-
-.catalog-modal-image {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    border-radius: 16px;
-    background: #e7e1dc;
-    object-fit: cover;
-}
-
-.catalog-modal-detail {
-    margin-bottom: 16px;
-}
-
-.catalog-modal-detail h3 {
-    margin: 0 0 4px;
-    color: #18181c;
-    font-size: 20px;
-    font-weight: 600;
-    line-height: 1.4;
-}
-
-.catalog-modal-detail p {
-    margin: 0;
-    color: #45464a;
-    font-size: 16px;
-    line-height: 1.45;
-}
-
-.catalog-modal-price {
-    margin-bottom: 16px;
-}
-
-.catalog-modal-price h3 {
-    font-weight: 400;
-}
-
-.catalog-modal-price p {
-    color: #18181c;
-    font-size: 20px;
-    font-weight: 700;
-    line-height: 1.4;
-}
-
-.catalog-order-btn {
-    display: flex;
-    width: 100%;
-    min-height: 52px;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 10px 16px;
-    border: 2px solid rgba(255, 255, 255, .64);
-    border-radius: 8px;
-    background: linear-gradient(180deg, #0878ed, #005ed7);
-    color: #fff;
-    font-size: 16px;
-    font-weight: 600;
-    text-decoration: none;
-}
-
-.catalog-order-btn:hover {
-    color: #fff;
-    filter: brightness(1.06);
-}
-
-.modal-backdrop.show {
-    opacity: .55;
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-}
 
 /* Tablet dan HP: gambar di atas, detail di bawah */
 @media (max-width: 767.98px) {
@@ -322,6 +249,7 @@
         font-size: 16px;
     }
 }
+
 /* =====================================================
    3. CTA BANNER
 ===================================================== */
@@ -465,7 +393,7 @@
     gap: 8px;
 }
 
-#catalogPagination .page-item + .page-item .page-link {
+#catalogPagination .page-item+.page-item .page-link {
     margin-left: 0;
 }
 

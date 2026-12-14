@@ -78,7 +78,9 @@
     color: #2B2B2B;
     font-family: 'SF Pro Display', sans-serif;
     font-size: 48px;
-    width: 366px;
+    width: 100%;
+    max-width: 366px;
+    min-width: 0;
     font-weight: 700;
     line-height: 56px;
     letter-spacing: -0.02em;
@@ -436,10 +438,8 @@ textarea.contact-input {
     color: #ffffff;
 
     background-image:
-        linear-gradient(
-            rgba(0, 0, 0, 0.44),
-            rgba(0, 0, 0, 0.44)
-        ),
+        linear-gradient(rgba(0, 0, 0, 0.44),
+            rgba(0, 0, 0, 0.44)),
         url("../img/cta/cta.png");
 
     background-size: cover;
@@ -535,9 +535,9 @@ textarea.contact-input {
     }
 
     .contact-branch-title {
-        margin-bottom: 28px;
-        font-size: 26px;
-        line-height: 34px;
+        width: 100%;
+        font-size: clamp(24px, 7vw, 28px);
+        line-height: 1.25;
     }
 
     .contact-branch-grid {

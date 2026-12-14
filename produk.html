@@ -11,59 +11,40 @@
     <link rel="stylesheet" href="css/produk.css">
 </head>
 
-<body id="top">
+<body id="top" class="catalog-page">
 
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg hero-navbar">
-        <div class="container">
-
-            <a class="navbar-brand" href="index.html">
-                <img src="img/logo/Alam-Indah.png" alt="Logo Alam Indah" class="logo">
-            </a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAlamIndah"
-                aria-controls="navbarAlamIndah" aria-expanded="false" aria-label="Buka navigasi">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="navbarAlamIndah">
-                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="produk.html">Produk</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="layanan.html">Layanan</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="cabang.html">Cabang</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="artikel.html">Artikel</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="kontak.html">Kontak</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="btn btn-primary btn-sm nav-button" href="aboutus.html">
-                            Alam Indah ↗
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
-        </div>
-    </nav>
-
-
-    <!-- HERO SECTION -->
+    <!-- HERO SECTION (navbar + hero, sama seperti halaman Layanan) -->
     <section class="hero hero-produk">
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg hero-navbar">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/logo/Alam-Indah.png" alt="Logo Alam Indah" class="logo">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAlamIndah"
+                    aria-controls="navbarAlamIndah" aria-expanded="false" aria-label="Buka navigasi">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarAlamIndah">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                        <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+                        <li class="nav-item"><a class="nav-link" href="layanan.html">Layanan</a></li>
+                        <li class="nav-item"><a class="nav-link" href="cabang.html">Cabang</a></li>
+                        <li class="nav-item"><a class="nav-link" href="artikel.html">Artikel</a></li>
+                        <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+
+                        <li class="nav-item">
+                            <a class="btn btn-primary btn-sm nav-button" href="aboutus.html">Alam Indah ↗</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
 
         <!-- HERO CONTENT -->
         <div class="container hero-content">
@@ -109,141 +90,34 @@
                         </svg>
                         <input id="catalogSearch" type="search" placeholder="Cari Produk" autocomplete="off">
                     </label>
+
                     <label class="catalog-select">
                         <span class="visually-hidden">Pilih cabang</span>
                         <select id="catalogBranch" aria-label="Cabang">
-                            <option value="all">Cabang Malang</option>
+                            <option value="malang">Cabang Malang</option>
                             <option value="berau">Cabang Berau</option>
                             <option value="balikpapan">Cabang Balikpapan</option>
                         </select>
                     </label>
+
                     <label class="catalog-select">
                         <span class="visually-hidden">Pilih jenis produk</span>
                         <select id="catalogCategory" aria-label="Jenis Produk">
                             <option value="all">Jenis Produk</option>
-                            <option value="candi">Batu Candi</option>
+                            <option value="koral">Koral</option>
                             <option value="paras">Batu Paras</option>
-                            <option value="mozaik">Mozaik</option>
-                            <option value="andesit">Koral</option>
-                            <option value="lempeng">Batu Lempeng</option>
-                            <option value="stik">Stik</option>
                             <option value="marmo">Marmo</option>
+                            <option value="lempeng">Lempeng</option>
+                            <option value="limestone">Limestone</option>
+                            <option value="andesit">Andesit</option>
+                            <option value="mozaik">Mozaik</option>
+                            <option value="coating">Coating</option>
                         </select>
                     </label>
                 </div>
 
-                <div class="catalog-grid" id="catalogGrid">
-                    <button class="catalog-card" type="button" data-category="candi"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Cocok untuk fasad, dinding interior, dan aksen dekoratif.">
-                        <img src="img/produk/catalog/alur-candi-cukil.png" alt="Batu Alur Candi Cukil" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Alur Candi Cukil</strong><span>Batu alam beralur hasil
-                                cukilan tangan, memberi tampilan berlapis yang tegas dan klasik.</span><b>Mulai
-                                Rp230.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="paras"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk fasad dan dinding interior dengan nuansa batu paras yang alami.">
-                        <img src="img/produk/catalog/paras-RTA.png" alt="Batu Paras RTA" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Batu Paras RTA</strong><span>Batu paras krem hangat
-                                berpermukaan kasar alami, cocok untuk fasad dan aksen.</span><b>Mulai
-                                Rp200.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="candi"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk dinding luar atau pagar yang ingin menonjolkan garis alur tradisional.">
-                        <img src="img/produk/catalog/alur-candi.png" alt="Batu Alur Candi" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Alur Candi</strong><span>Garis alur lurus rapi pada batu
-                                candi gelap, kokoh dan bernuansa tradisional.</span><b>Mulai
-                                Rp230.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="andesit"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk dinding atau lantai teras dengan tampilan minimalis dan rapi.">
-                        <img src="img/produk/catalog/andesit-polos.png" alt="Andesit Polos" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Andesit Polos</strong><span>Permukaan rata dan bersih
-                                berwarna abu alami, ideal untuk tampilan minimalis modern.</span><b>Mulai
-                                Rp200.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="mozaik"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk aksen dinding interior maupun fasad dengan tekstur susunan batu.">
-                        <img src="img/produk/catalog/mozaik-andesit.png" alt="Mozaik Andesit" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Mozaik Andesit</strong><span>Kepingan andesit berbagai
-                                ukuran disusun acak dengan nuansa abu hingga cokelat alami.</span><b>Mulai
-                                Rp250.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="andesit"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk fasad dan dinding luar yang membutuhkan tekstur batu yang kuat.">
-                        <img src="img/produk/catalog/andesit-RTA.png" alt="Andesit RTA" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Andesit RTA</strong><span>Andesit abu gelap bertekstur
-                                kasar, kuat dan tahan cuaca untuk area luar.</span><b>Mulai
-                                Rp220.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="mozaik"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk bidang aksen yang ingin menonjolkan pola hitam putih.">
-                        <img src="img/produk/catalog/mozaik-susun-sirih-bw.png" alt="Mozaik Susun Sirih Hitam Putih"
-                            loading="lazy">
-                        <span class="catalog-card-copy"><strong>Mozaik Susun Sirih Hitam Putih</strong><span>Susunan
-                                memanjang bergaya sirih berpadu hitam putih, kontras kuat untuk dinding
-                                statement.</span><b>Mulai
-                                Rp250.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="candi"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk fasad atau dinding eksterior bernuansa batu candi.">
-                        <img src="img/produk/catalog/candi-RTA.png" alt="Candi RTA" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Candi RTA</strong><span>Batu candi abu kehitaman
-                                bertekstur kasar, memberi karakter alami pada dinding fasad.</span><b>Mulai
-                                Rp215.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="mozaik"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk aksen dinding dengan kombinasi warna dan tekstur batu alam.">
-                        <img src="img/produk/catalog/alam-mozaik.png" alt="Alam Mozaik" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Alam Mozaik</strong><span>Perpaduan krem, abu, dan hitam
-                                dalam susunan mozaik yang natural dan hidup</span><b>Mulai
-                                Rp250.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="stik"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk aksen dinding dengan susunan vertikal berwarna merah bata.">
-                        <img src="img/produk/catalog/stik-merah.png" alt="Stik Merah" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Stik Merah</strong><span>Batu memanjang merah bata
-                                disusun tegak, memberi aksen hangat pada dinding rumah.</span><b>Mulai
-                                Rp275.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="lempeng"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk jalur taman, pijakan, atau area luar ruang.">
-                        <img src="img/produk/catalog/lempeng.png" alt="Lempeng" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Lempeng</strong><span>Lempeng batu alam berbentuk
-                                organik, tiap keping unik untuk taman dan pijakan.</span><b>Mulai
-                                Rp125.000/m²</b></span>
-                    </button>
-
-                    <button class="catalog-card" type="button" data-category="marmo"
-                        data-branches="malang,berau,balikpapan" data-price="Mulai Rp150.000/m²"
-                        data-use="Untuk aksen dinding dengan tampilan gelap yang elegan dan tegas.">
-                        <img src="img/produk/catalog/marmo-hitam.png" alt="Marmo Hitam" loading="lazy">
-                        <span class="catalog-card-copy"><strong>Marmo Hitam</strong><span>Batu hitam pekat yang elegan
-                                dan tegas, pas untuk dinding aksen mewah.</span><b>Mulai
-                                Rp200.000/m²</b></span>
-                    </button>
-
-                </div>
+                <!-- Kartu produk dibuat otomatis oleh js/produk.js dari js/products-data.js -->
+                <div class="catalog-grid" id="catalogGrid"></div>
 
                 <nav id="catalogPagination" class="mt-4 d-none" aria-label="Halaman produk">
                     <ul class="pagination justify-content-center mb-0"></ul>
@@ -271,150 +145,107 @@
             </div>
         </section>
         <!-- END CTA BANNER -->
+    </main>
 
 
-        <!-- FOOTER (sama dengan beranda; link anchor diarahkan ke index.html) -->
-        <footer class="site-footer">
-            <div class="container footer-container">
+    <!-- FOOTER (sama dengan beranda; link anchor diarahkan ke index.html) -->
+    <footer class="site-footer">
+        <div class="container footer-container">
 
-                <!-- Brand -->
-                <div class="footer-brand">
-                    <a href="index.html" class="footer-logo">
-                        <img src="img/logo/Alam-Indah.png" alt="Alam Indah">
-                    </a>
+            <!-- Brand -->
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <img src="img/logo/Alam-Indah.png" alt="Alam Indah">
+                </a>
 
-                    <p class="footer-description">
-                        Alam Indah menyediakan pilihan batu alam berkualitas
-                        untuk kebutuhan hunian, bangunan komersial, dan berbagai proyek.
-                    </p>
+                <p class="footer-description">
+                    Alam Indah menyediakan pilihan batu alam berkualitas
+                    untuk kebutuhan hunian, bangunan komersial, dan berbagai proyek.
+                </p>
 
-                    <div class="footer-socials">
-                        <a href="#" aria-label="Instagram Alam Indah"><img src="icons/IG.png"></a>
-                        <a href="#" aria-label="Facebook Alam Indah"><img src="icons/FB.png"></a>
-                        <a href="#" aria-label="WhatsApp Alam Indah"><img src="icons/WA.png"></a>
-                    </div>
-                </div>
-
-                <!-- Footer Links -->
-                <div class="footer-content">
-
-                    <div class="footer-column">
-                        <h3>NAVIGASI</h3>
-                        <ul>
-                            <li><a href="index.html">Beranda</a></li>
-                            <li><a href="index.html#produk">Produk</a></li>
-                            <li><a href="index.html#layanan">Layanan</a></li>
-                            <li><a href="index.html#testimoni">Testimoni</a></li>
-                            <li><a href="index.html#artikel">Artikel &amp; Tips</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="footer-column footer-contact">
-                        <h3>KONTAK</h3>
-                        <ul>
-                            <li>
-                                <span>Malang (Pusat)</span>
-                                <a href="tel:+6281358734165">+62 813-5873-4165</a>
-                            </li>
-                            <li>
-                                <span>Berau</span>
-                                <a href="tel:+62123456789">+62 852-3435-2043</a>
-                            </li>
-                            <li>
-                                <span>Balikpapan</span>
-                                <a href="tel:+6282157310589">+62 821-5731-0589</a>
-                            </li>
-                            <li>
-                                <span>Email</span>
-                                <a href="mailto:girimulyamalang@gmail.com">girimulyamalang@gmail.com</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="footer-column">
-                        <h3>LOKASI</h3>
-                        <ul>
-                            <li><a href="index.html#cabang">Malang (Pusat)</a></li>
-                            <li><a href="index.html#cabang">Berau</a></li>
-                            <li><a href="index.html#cabang">Balikpapan</a></li>
-                        </ul>
-                    </div>
-
-                    <!-- Newsletter -->
-                    <div class="footer-newsletter">
-                        <h3>Dapatkan informasi dan inspirasi batu alam</h3>
-
-                        <form class="newsletter-form" id="newsletterForm">
-                            <label for="newsletterEmail" class="visually-hidden">Alamat email</label>
-                            <input type="email" id="newsletterEmail" name="email" placeholder="Alamat email kamu"
-                                required>
-                            <button type="submit" aria-label="Daftar newsletter">Daftar <span>↗</span></button>
-                        </form>
-
-                        <p class="newsletter-message" id="newsletterMessage" aria-live="polite"></p>
-                    </div>
-
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/batualamgirimulya/" aria-label="Instagram Alam Indah"><img src="icons/IG.png"></a>
+                    <a href="#https://www.facebook.com/p/Batu-Alam-Giri-Mulya-Malang-61555066163555/" aria-label="Facebook Alam Indah"><img src="icons/FB.png"></a>
+                    <a href="kontak.html" aria-label="WhatsApp Alam Indah"><img src="icons/WA.png"></a>
                 </div>
             </div>
 
-            <!-- Copyright -->
-            <div class="container footer-bottom">
-                <p>© 2026 Alam Indah. Hak cipta dilindungi.</p>
-                <a href="#top">Kembali ke atas ↑</a>
-            </div>
-        </footer>
+            <!-- Footer Links -->
+            <div class="footer-content">
 
-        <div class="modal fade catalog-modal" id="catalogModal" tabindex="-1" aria-labelledby="catalogModalTitle"
-            aria-describedby="catalogModalDescription" aria-hidden="true">
-            <div class="modal-dialog modal-lg modal-dialog-centered">
-                <div class="modal-content">
-
-                    <div class="modal-header">
-                        <h2 class="modal-title" id="catalogModalTitle">Produk</h2>
-
-                        <button type="button" class="catalog-modal-close" data-bs-dismiss="modal" aria-label="Tutup">
-                            &times;
-                        </button>
-                    </div>
-
-                    <div class="modal-body">
-                        <div class="row g-4 align-items-center">
-
-                            <div class="col-md-6">
-                                <img class="catalog-modal-image" id="catalogModalImage" src="" alt="">
-                            </div>
-
-                            <div class="col-md-6">
-                                <section class="catalog-modal-detail">
-                                    <h3>Deskripsi Batu</h3>
-                                    <p id="catalogModalDescription"></p>
-                                </section>
-
-                                <section class="catalog-modal-detail">
-                                    <h3>Saran Pemakaian</h3>
-                                    <p id="catalogModalUse"></p>
-                                </section>
-
-                                <section class="catalog-modal-detail catalog-modal-price">
-                                    <h3>Harga</h3>
-                                    <p id="catalogModalPrice"></p>
-                                </section>
-
-                                <a class="catalog-order-btn" id="catalogOrderLink" href="mailto:alam@gmail.com">
-                                    Pesan Sekarang <span aria-hidden="true">↗</span>
-                                </a>
-                            </div>
-
-                        </div>
-                    </div>
-
+                <div class="footer-column">
+                    <h3>NAVIGASI</h3>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="index.html#produk">Produk</a></li>
+                        <li><a href="index.html#layanan">Layanan</a></li>
+                        <li><a href="index.html#testimoni">Testimoni</a></li>
+                        <li><a href="index.html#artikel">Artikel &amp; Tips</a></li>
+                    </ul>
                 </div>
+
+                <div class="footer-column footer-contact">
+                    <h3>KONTAK</h3>
+                    <ul>
+                        <li>
+                            <span>Malang (Pusat)</span>
+                            <a href="tel:+6281358734165">+62 813-5873-4165</a>
+                        </li>
+                        <li>
+                            <span>Berau</span>
+                            <a href="tel:+6285234352043">+62 852-3435-2043</a>
+                        </li>
+                        <li>
+                            <span>Balikpapan</span>
+                            <a href="tel:+6282157310589">+62 821-5731-0589</a>
+                        </li>
+                        <li>
+                            <span>Email</span>
+                            <a href="mailto:girimulyamalang@gmail.com">girimulyamalang@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>LOKASI</h3>
+                    <ul>
+                        <li><a href="index.html#cabang">Malang (Pusat)</a></li>
+                        <li><a href="index.html#cabang">Berau</a></li>
+                        <li><a href="index.html#cabang">Balikpapan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="footer-newsletter">
+                    <h3>Dapatkan informasi dan inspirasi batu alam</h3>
+
+                    <form class="newsletter-form" id="newsletterForm">
+                        <label for="newsletterEmail" class="visually-hidden">Alamat email</label>
+                        <input type="email" id="newsletterEmail" name="email" placeholder="Alamat email kamu" required>
+                        <button type="submit" aria-label="Daftar newsletter">Kirim <span>↗</span></button>
+                    </form>
+
+                    <p class="newsletter-message" id="newsletterMessage" aria-live="polite"></p>
+                </div>
+
             </div>
         </div>
 
-        <script src="js/script.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="js/produk.js"></script>
+        <!-- Copyright -->
+        <div class="container footer-bottom">
+            <p>© 2026 Alam Indah. Hak cipta dilindungi.</p>
+            <a href="#top">Kembali ke atas ↑</a>
+        </div>
+    </footer>
+
+    <!-- Popup detail produk dibuat otomatis oleh js/product-modal.js, jadi tidak ada HTML modal di sini -->
+
+    <!-- JavaScript (urutan penting: data -> popup -> halaman produk) -->
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/produk-data.js"></script>
+    <script src="js/produk-modal.js"></script>
+    <script src="js/produk.js"></script>
 </body>
 
 </html>

@@ -71,7 +71,7 @@
                                 <h3>Harga</h3>
                                 <p id="catalogModalPrice"></p>
                             </section>
-                            <a class="catalog-order-btn" id="catalogOrderLink" href="mailto:alam@gmail.com">
+                            <a class="catalog-order-btn" id="catalogOrderLink" href="mailto:girimulyamalang@gmail.com">
                                 Pesan Sekarang <span aria-hidden="true">↗</span>
                             </a>
                         </div>
